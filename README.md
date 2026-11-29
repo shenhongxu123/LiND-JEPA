@@ -2,13 +2,12 @@
 
 # LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models
 
-
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/ShenHongxu/LiND-JEPA)
 
 [Results](#results) · [Installation](#installation) · [Datasets](#datasets) · [Training and evaluation](#training-and-evaluation) · [Checkpoints](https://huggingface.co/ShenHongxu/LiND-JEPA)
 
 </div>
 
-We propose **LiND-JEPA**, a latent world model that organizes latent representations into two subspaces capturing complementary linear and nonlinear dynamics.
 
 ![Framework of LiND-JEPA](assets/framework.png)
 
