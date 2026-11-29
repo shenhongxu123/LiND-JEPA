@@ -1,0 +1,28 @@
+# Local datasets, model checkpoints, and experiment outputs
+/data/
+/runs/
+/checkpoints/
+*.h5
+*.hdf5
+*.zst
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Python environments, caches, and build outputs
+/.venv/
+/venv/
+/.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/build/
+/dist/
+*.egg-info/
+
+# Local environment settings and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
