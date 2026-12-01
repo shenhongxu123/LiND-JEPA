@@ -2,6 +2,7 @@
 
 # LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models
 
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.40543)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow)](https://huggingface.co/ShenHongxu/LiND-JEPA)
 
 [Results](#results) · [Installation](#installation) · [Datasets](#datasets) · [Training and evaluation](#training-and-evaluation) · [Checkpoints](https://huggingface.co/ShenHongxu/LiND-JEPA)
